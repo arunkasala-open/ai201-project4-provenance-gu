@@ -1,0 +1,182 @@
+{
+  "entries": [
+    {
+      "attribution": "likely_ai",
+      "confidence": 0.4836,
+      "content_id": "c_eb831f55",
+      "creator_id": "alice",
+      "detail": {
+        "appeal_id": "a_391fd735",
+        "appeal_reasoning": "I wrote this myself from personal experience. I am a non-native English speaker and my writing style may appear more formal than typical.",
+        "links_to_classification": "c_eb831f55",
+        "original_attribution": "likely_ai",
+        "original_confidence": 0.4836
+      },
+      "event_type": "appeal",
+      "id": 4,
+      "label_variant": null,
+      "llm_score": null,
+      "p_ai_combined": 0.7418,
+      "signals": null,
+      "status": "under_review",
+      "style_score": null,
+      "timestamp": "2026-06-28T21:35:43.001169+00:00"
+    },
+    {
+      "attribution": "uncertain",
+      "confidence": 0.3463,
+      "content_id": "c_9f0ce857",
+      "creator_id": "carol",
+      "detail": {
+        "degraded": false,
+        "low_reliability": true,
+        "pipeline": "llm + stylometry",
+        "rationale": "The text presents a balanced view with generic phrases and lacks specific, personal anecdotes or operational details.",
+        "signals_disagree": false
+      },
+      "event_type": "classification",
+      "id": 3,
+      "label_variant": "uncertain",
+      "llm_score": 0.755,
+      "p_ai_combined": 0.6732,
+      "signals": {
+        "llm": {
+          "mock": false,
+          "p_ai": 0.755,
+          "rationale": "The text presents a balanced view with generic phrases and lacks specific, personal anecdotes or operational details.",
+          "raw_p_ai": 0.8
+        },
+        "stylometric": {
+          "features": {
+            "artifact_density": {
+              "ai_score": 0.6,
+              "raw": 0.0
+            },
+            "burstiness": {
+              "ai_score": 0.852,
+              "raw": 3.742
+            },
+            "mattr": {
+              "ai_score": 0.0,
+              "raw": 0.928
+            },
+            "punct_variety": {
+              "ai_score": 0.75,
+              "raw": 3
+            }
+          },
+          "low_reliability": true,
+          "p_ai": 0.5504,
+          "word_count": 46
+        }
+      },
+      "status": "classified",
+      "style_score": 0.5504,
+      "timestamp": "2026-06-28T21:35:42.404068+00:00"
+    },
+    {
+      "attribution": "likely_human",
+      "confidence": 0.6326,
+      "content_id": "c_c8db47c9",
+      "creator_id": "bob",
+      "detail": {
+        "degraded": false,
+        "low_reliability": true,
+        "pipeline": "llm + stylometry",
+        "rationale": "The text includes specific, lived operational details like a CVE number, a concrete tool command, and a personal anecdote.",
+        "signals_disagree": false
+      },
+      "event_type": "classification",
+      "id": 2,
+      "label_variant": "high_confidence_human",
+      "llm_score": 0.16,
+      "p_ai_combined": 0.1837,
+      "signals": {
+        "llm": {
+          "mock": false,
+          "p_ai": 0.16,
+          "rationale": "The text includes specific, lived operational details like a CVE number, a concrete tool command, and a personal anecdote.",
+          "raw_p_ai": 0.1
+        },
+        "stylometric": {
+          "features": {
+            "artifact_density": {
+              "ai_score": 0.0,
+              "raw": 9.615
+            },
+            "burstiness": {
+              "ai_score": 0.627,
+              "raw": 4.867
+            },
+            "mattr": {
+              "ai_score": 0.0,
+              "raw": 0.973
+            },
+            "punct_variety": {
+              "ai_score": 0.25,
+              "raw": 5
+            }
+          },
+          "low_reliability": true,
+          "p_ai": 0.2192,
+          "word_count": 52
+        }
+      },
+      "status": "classified",
+      "style_score": 0.2192,
+      "timestamp": "2026-06-28T21:35:41.567198+00:00"
+    },
+    {
+      "attribution": "likely_ai",
+      "confidence": 0.4836,
+      "content_id": "c_eb831f55",
+      "creator_id": "alice",
+      "detail": {
+        "degraded": false,
+        "low_reliability": true,
+        "pipeline": "llm + stylometry",
+        "rationale": "The text lacks lived operational specifics and contains symmetric, generic phrases.",
+        "signals_disagree": false
+      },
+      "event_type": "classification",
+      "id": 1,
+      "label_variant": "high_confidence_ai",
+      "llm_score": 0.84,
+      "p_ai_combined": 0.7418,
+      "signals": {
+        "llm": {
+          "mock": false,
+          "p_ai": 0.84,
+          "rationale": "The text lacks lived operational specifics and contains symmetric, generic phrases.",
+          "raw_p_ai": 0.9
+        },
+        "stylometric": {
+          "features": {
+            "artifact_density": {
+              "ai_score": 0.6,
+              "raw": 0.0
+            },
+            "burstiness": {
+              "ai_score": 0.778,
+              "raw": 4.11
+            },
+            "mattr": {
+              "ai_score": 0.0,
+              "raw": 0.919
+            },
+            "punct_variety": {
+              "ai_score": 1.0,
+              "raw": 2
+            }
+          },
+          "low_reliability": true,
+          "p_ai": 0.5945,
+          "word_count": 46
+        }
+      },
+      "status": "classified",
+      "style_score": 0.5945,
+      "timestamp": "2026-06-28T21:35:40.576417+00:00"
+    }
+  ]
+}
